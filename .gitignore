@@ -1,0 +1,16 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+# Environnements virtuels Python
+.venv/
+venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+
+# Fichiers temporaires Jupyter
+.ipynb_checkpoints/
+
+# Fichiers de configuration personnels
+.env
+
